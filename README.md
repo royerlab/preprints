@@ -11,7 +11,7 @@ Every preprint listed here is publicly available on bioRxiv, arXiv, Zenodo, Prep
 
 - **Proteome-scale inference of transcription factor binding motifs from predicted protein-DNA structures**  
   Iovino B, Bulaong N, … Royer LA · Nov 2026 · <sub>CC BY 4.0</sub>  
-  📝 [bioRxiv](https://doi.org/10.64898/2026.11.18.767614)
+  📄 [PDF](pdf/2026_zebramotif.pdf) <sub>(v1)</sub> · 📝 [bioRxiv](https://doi.org/10.64898/2026.11.18.767614) · 💻 [code](https://github.com/czbiohub-sf/tf-motif-screen)
 - **CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models**  
   Theodoro I, Bragantini J, Royer LA · Oct 2026 · <sub>CC BY-NC-ND 4.0</sub>  
   📄 [PDF](pdf/2026_celltrack-bench.pdf) <sub>(v1)</sub> · 📝 [arXiv](https://arxiv.org/abs/2610.31566) · 💻 [code](https://github.com/royerlab/celltrack-bench)
@@ -29,7 +29,7 @@ Every preprint listed here is publicly available on bioRxiv, arXiv, Zenodo, Prep
   📄 [PDF](pdf/2026_tfm-perturbation.pdf) <sub>(v1)</sub> · 📝 [bioRxiv](https://doi.org/10.64898/2026.06.28.735106) · 💻 [code](https://github.com/royerlab/tfm-perturbation)
 - **DanioDecima: A DNA sequence-to-function model of zebrafish embryogenesis**  
   Voges MJ, Kim YJ, … Royer LA · May 2026 · <sub>CC BY-NC 4.0</sub>  
-  📝 [bioRxiv](https://doi.org/10.64898/2026.05.29.728876) · 💻 [code](https://github.com/czbiohub-sf/DanioDecima)
+  📄 [PDF](pdf/2026_daniodecima.pdf) <sub>(v1)</sub> · 📝 [bioRxiv](https://doi.org/10.64898/2026.05.29.728876) · 💻 [code](https://github.com/czbiohub-sf/DanioDecima)
 - **Gamma is Unavoidable: Correcting the Display of Microscopy Images**  
   Lord SJ, Mullins RD, Royer LA · Apr 2026 · <sub>CC BY 4.0</sub>  
   📄 [PDF](pdf/2026_gamma.pdf) · 📝 [Zenodo](https://doi.org/10.5281/zenodo.19835353)
@@ -89,7 +89,7 @@ Every preprint listed here is publicly available on bioRxiv, arXiv, Zenodo, Prep
   📄 [PDF](pdf/2019_gln.pdf) <sub>(authors' copy)</sub> · 📝 [ICML 2019 workshop](https://graphreason.github.io/papers/7.pdf) · 📝 [workshop papers (spotlight)](https://graphreason.github.io/papers)
 - **Applications, Promises, and Pitfalls of Deep Learning for Fluorescence Image Reconstruction**  
   Belthangady C, Royer LA · Feb 2019 · <sub>CC BY 4.0</sub>  
-  📝 [Preprints.org](https://doi.org/10.20944/preprints201812.0137.v2) · 📰 [Nature Methods 2019](https://doi.org/10.1038/s41592-019-0458-z)
+  📄 [PDF](pdf/2019_dl-review.pdf) <sub>(v2)</sub> · 📝 [Preprints.org](https://doi.org/10.20944/preprints201812.0137.v2) · 📰 [Nature Methods 2019](https://doi.org/10.1038/s41592-019-0458-z)
 - **Noise2Self: Blind Denoising by Self-Supervision**  
   Batson J, Royer LA · Jan 2019 · <sub>arXiv licence</sub>  
   📄 [PDF](pdf/2019_noise2self.pdf) · 📝 [arXiv](https://arxiv.org/abs/1901.11365) · 📰 [ICML 2019](https://proceedings.mlr.press/v97/batson19a.html) · 💻 [code](https://github.com/czbiohub-sf/noise2self)
@@ -112,5 +112,5 @@ Preprints led by collaborators or consortia, with Royer Lab members among the au
 
 ## Licences
 
-Each PDF copy keeps the licence it was posted under: Creative Commons (CC BY, CC BY-NC, or CC BY-NC-ND 4.0) or, for older arXiv preprints, the arXiv licence, under which the authors retain copyright; the workshop paper is the authors' own copy. Copies are verbatim; bioRxiv copies carry the server's stamp on every page.
+Each PDF copy keeps the licence it was posted under: Creative Commons (CC BY, CC BY-NC, or CC BY-NC-ND 4.0) or, for older arXiv preprints, the arXiv licence, under which the authors retain copyright; the workshop paper is the authors' own copy. Copies are verbatim; bioRxiv and Preprints.org copies carry the server's stamp on every page.
 
