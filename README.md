@@ -2,7 +2,7 @@
 
 Preprints from the [Royer Lab](https://royerlab.org) at [Biohub](https://biohub.org), newest first. The preprint is often our longer "director's cut", with extra material that did not fit the journal version.
 
-Every preprint listed here is publicly available on bioRxiv, arXiv, Zenodo or Preprints.org. **PDF** links point to a verbatim copy kept in this repository, redistributed under the preprint's licence; the server link always has the latest version.
+Every preprint listed here is publicly available on bioRxiv, arXiv, Zenodo, Preprints.org or, for one workshop paper, the workshop's website. **PDF** links point to a verbatim copy kept in this repository, redistributed under the preprint's licence; the server link always has the latest version.
 
 **Legend:** 📄 PDF copy here · 📝 preprint server · 📰 published version · 💻 code · 🌐 website
 
@@ -83,7 +83,10 @@ Every preprint listed here is publicly available on bioRxiv, arXiv, Zenodo or Pr
 
 - **Molecular Cross-Validation for Single-Cell RNA-seq**  
   Batson J, Royer LA, Webber JT · Sep 2019 · <sub>CC BY 4.0</sub>  
-  📝 [bioRxiv](https://doi.org/10.1101/786269) · 💻 [code](https://github.com/czbiohub-sf/molecular-cross-validation)
+  📄 [PDF](pdf/2019_molecular-cross-validation.pdf) <sub>(v1)</sub> · 📝 [bioRxiv](https://doi.org/10.1101/786269) · 💻 [code](https://github.com/czbiohub-sf/molecular-cross-validation)
+- **Graph Learning Networks**  
+  Hadziosmanovic VJ, Li Y, … Royer LA · Jun 2019 · <sub>authors' copyright</sub>  
+  📄 [PDF](pdf/2019_gln.pdf) <sub>(authors' copy)</sub> · 📝 [ICML 2019 workshop](https://graphreason.github.io/papers/7.pdf) · 📝 [workshop papers (spotlight)](https://graphreason.github.io/papers)
 - **Applications, Promises, and Pitfalls of Deep Learning for Fluorescence Image Reconstruction**  
   Belthangady C, Royer LA · Feb 2019 · <sub>CC BY 4.0</sub>  
   📝 [Preprints.org](https://doi.org/10.20944/preprints201812.0137.v2) · 📰 [Nature Methods 2019](https://doi.org/10.1038/s41592-019-0458-z)
@@ -109,5 +112,5 @@ Preprints led by collaborators or consortia, with Royer Lab members among the au
 
 ## Licences
 
-Each PDF copy keeps the licence it was posted under: Creative Commons (CC BY, CC BY-NC, or CC BY-NC-ND 4.0) or, for older arXiv preprints, the arXiv licence, under which the authors retain copyright. Copies are verbatim; bioRxiv copies carry the server's stamp on every page.
+Each PDF copy keeps the licence it was posted under: Creative Commons (CC BY, CC BY-NC, or CC BY-NC-ND 4.0) or, for older arXiv preprints, the arXiv licence, under which the authors retain copyright; the workshop paper is the authors' own copy. Copies are verbatim; bioRxiv copies carry the server's stamp on every page.
 
